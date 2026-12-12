@@ -5,3 +5,5 @@ TARGET = lab4
 SOURCES += main.cpp
 HEADERS += adaptivefield.h
 SOURCES += adaptivefield.cpp
+HEADERS += formwindow.h
+SOURCES += formwindow.cpp

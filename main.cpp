@@ -1,11 +1,10 @@
 #include <QApplication>
-#include <QWidget>
+#include "formwindow.h"
 
 int main(int argc, char **argv)
 {
     QApplication app(argc, argv);
-    QWidget window;
-    window.setWindowTitle("Лабораторная работа № 4");
+    FormWindow window;
     window.show();
     return app.exec();
 }
